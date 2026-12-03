@@ -40,4 +40,6 @@
 #define yawPin 10
 #define pitchPin 11
 #define rollPin 12
+#define bttxPin 3
+#define btrxPin 2
 

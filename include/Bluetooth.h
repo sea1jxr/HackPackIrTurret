@@ -1,0 +1,2 @@
+void handleBluetoothCommandIfAny();
+void InitializeBluetoothReceiver();

@@ -1,7 +1,8 @@
 #include <Arduino.h>
 
+#include "Bluetooth.h"
 #include "TurretActions.h"
-#include "IRremote.h"
+#include "IRRemote.h"
 #include "DistanceUtilities.h"
 #include "Screen.h"
 
@@ -21,7 +22,8 @@ void setup()
     // Just to know which program is running on my microcontroller
     Serial.println(String(F("START ")) + __FILE__  + String(F(" from ")) + __DATE__ + String(F(" @ ")) + __TIME__);
 
-    InitializeIrReciever();
+    InitializeIrReceiver();
+    InitializeBluetoothReceiver();
 
     // set servo motors to home position
     homeServos();

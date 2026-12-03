@@ -6,7 +6,7 @@
 #include "EvvyMods.h"
 
 
-void InitializeIrReciever() {
+void InitializeIrReceiver() {
     // Start the receiver and if not 3. parameter specified, take LED_BUILTIN pin from the internal boards definition as default feedback LED
     IrReceiver.begin(irPin, ENABLE_LED_FEEDBACK);
 
