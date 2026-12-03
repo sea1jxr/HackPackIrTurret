@@ -2,6 +2,7 @@
 #include <U8g2lib.h>
 
 #include "EvvyMods.h"
+#include "Bluetooth.h"
 #include "TurretActions.h"
 #include "DistanceUtilities.h"
 #include "IRremote.h"
@@ -48,6 +49,7 @@ void loop()
 
 
     handleIrCommandIfAny();
+    handleBluetoothCommandIfAny();
 
     turretState->DoLoopWork(loopCount);
 

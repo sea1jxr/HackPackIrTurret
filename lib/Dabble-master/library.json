@@ -1,0 +1,9 @@
+{
+  "name": "Dabble-master",
+  "version": "1.5.2",
+  "build": {
+    "flags": [
+      "-w"
+    ]
+  }
+}
